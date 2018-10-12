@@ -1,18 +1,14 @@
 # apt相关目录
 
-```
-/var/lib/dpkg/available
-文件的内容是软件包的描述信息, 该软件包括当前系统所使用的 ubunt 安装源中的所有软件包,其中包括当前系统中已安装的和未安装的软件包.
-```
-```
-/var/cache/apt/archives
+* `/var/lib/dpkg/available`
+文件的内容是软件包的描述信息, 该软件包括当前系统所使用的 ubunt 安装源中的所有软件包,
+其中包括当前系统中已安装的和未安装的软件包.
+
+* `/var/cache/apt/archives`
 目录是在用 apt-get install 安装软件时，软件包的临时存放路径
-```
-```
-/etc/apt/sources.list
+
+* `/etc/apt/sources.list`
 存放的是软件源站点
-```
-```
-/var/lib/apt/lists
+
+* `/var/lib/apt/lists`
 使用apt-get update命令会从/etc/apt/sources.list中下载软件列表，并保存到该目录
-```
