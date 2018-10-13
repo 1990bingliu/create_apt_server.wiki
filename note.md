@@ -14,7 +14,8 @@
 使用apt-get update命令会从/etc/apt/sources.list中下载软件列表，并保存到该目录
 
 # apt常用指令
-
+* 删除软件包 `sudo apt-get remove <packageName> --purge` 
+* 重新安装软件包 `sudo apt-get install package --reinstall `
 # dpkg常用指令
 * 查看deb包版本信息 `dpkg -l <packageName>`
 * 查看deb包详细信息 `dpkg -s <packageName` (类似 `apt-cache show <packageNmae>`)
