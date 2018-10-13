@@ -22,3 +22,4 @@
 * 安装包 `dpkg -i <packageName`
 * 提取包的DEBAIN信息 `dpkg -c <packageName> <path>`
 * 提取内容 `dpkg -X <packageName> <path>`
+* 重新打包 `dpkg -b <deb_Folder> <Dir>`
