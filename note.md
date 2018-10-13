@@ -17,5 +17,6 @@
 
 # dpkg常用指令
 * 查看deb包版本信息 `dpkg -l <packageName>`
+* 查看deb包详细信息 `dpkg -s <packageName` (类似 `apt-cache show <packageNmae>`)
 * 查看deb包将要安装的文件路径  `dpkg -L <pakcageName>`
 
