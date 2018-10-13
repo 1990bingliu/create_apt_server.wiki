@@ -14,3 +14,8 @@
 使用apt-get update命令会从/etc/apt/sources.list中下载软件列表，并保存到该目录
 
 # apt常用指令
+
+# dpkg常用指令
+* 查看deb包版本信息 `dpkg -l <packageName>`
+* 查看deb包将要安装的文件路径  `dpkg -L <pakcageName>`
+
