@@ -24,4 +24,4 @@ $ dpkg-scanpackages debs  /dev/null  | gzip > debs/Packages.gz
               autoindex_localtime on;   ##显示时间
           }
        }
-``
+```
