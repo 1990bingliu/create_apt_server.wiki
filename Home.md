@@ -1,3 +1,6 @@
+# APT是什么
+ APT（Advanced Packaging Tool，高级软件包管理工具）
+
 # 搭建apt-get服务器
 
 1.step.1 安装dpkg-dev nginx
