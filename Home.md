@@ -10,8 +10,30 @@ $ apt-get install dpkg-dev nginx
 
 2. step.2 deb包创建仓库
 
+* step.2.1 创建gpg 秘钥
 ```
-$ dpkg-scanpackages debs  /dev/null  | gzip > debs/Packages.gz
+$ sudo apt-get install rng-tools
+$ sudo rngd -r /dev/urandom
+
+$ gpg --genkey
+$ gpg --list-key
+
+$ gpg -a export B93B999 > youGPGkey.pub
+
+```
+
+* step.2.2 生成package list文件及relase文件，并用gpg签发
+
+```
+$ apiRepos="/home/soft-data"
+$ softDir="soft"
+
+$ cd ${apiRepos}
+$ sudo dpkg-scanpackages ${softDir} > ${softDir}/Packages
+$ sudo gzip -9c ${softDir}/Packages > ${softDir}/Packages.gz
+$ sudo apt-ftparchive release ${softDir} > ${softDir}/Release
+$ sudo gpg -abs --default-key B93B999 -o ${softDir}/Release.gpg ${softDir}/Release
+$ sudo gpg --clearsign --default-key B93B999 -o ${softDir}/InRelease ${softDir}/Release
 ```
 
 3. step.3 配置nginx代理
