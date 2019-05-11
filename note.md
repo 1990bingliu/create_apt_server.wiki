@@ -15,7 +15,11 @@
 
 # apt常用指令
 * 删除软件包 `sudo apt-get remove <packageName> --purge` 
-* 重新安装软件包 `sudo apt-get install package --reinstall `
+* 重新安装软件包 `sudo apt-get install <packageName> --reinstall `
+* 指定包的版本安装 `sudo apt-get install <packageName>=<version> ` 
+* 查看指定包的详情（无论是否已安装） `apt-cache show <packageName>`
+* 列出指字包的所来源的版本 `apt-cache madison <packageName>`
+
 # dpkg常用指令
 * 查看已安装deb包版本信息 `dpkg -l <packageName>`
 * 查看已安装deb包详细信息 `dpkg -s <packageName` (类似 `apt-cache show <packageNmae>`)
